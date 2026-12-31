@@ -1,0 +1,10 @@
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+build/
+.arduino/
+.env
+**/secrets.h
+.DS_Store
